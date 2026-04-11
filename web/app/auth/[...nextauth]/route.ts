@@ -11,8 +11,6 @@ const handler = NextAuth({
         password: { label: "Password", type: "password" }
       },
       async authorize(credentials) {
-        // 1. Fetch user from your .NET API or DB
-        // For now, let's use a dummy user to test your UI
         const dummyUser = { 
           id: "1", 
           email: "student@uoc.lk", 
@@ -29,7 +27,7 @@ const handler = NextAuth({
     })
   ],
   pages: {
-    signIn: '/auth/signin', // We will build your legacy UI here
+    signIn: '/auth/signin',
   },
   session: { strategy: "jwt" }
 });

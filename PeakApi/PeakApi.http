@@ -1,0 +1,6 @@
+@PeakApi_HostAddress = http://localhost:5159
+
+GET {{PeakApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
